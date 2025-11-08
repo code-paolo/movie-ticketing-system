@@ -132,6 +132,7 @@ export function HelpCenterPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [isChatbotOpen, setIsChatbotOpen] = useState(false);
+  const [isChatbotMinimized, setIsChatbotMinimized] = useState(false);
   const [isReportModalOpen, setIsReportModalOpen] = useState(false);
 
   const filteredTopics = helpTopics.filter((topic) => {
@@ -438,7 +439,13 @@ export function HelpCenterPage() {
       {/* Modals */}
       <ChatbotModal
         isOpen={isChatbotOpen}
-        onClose={() => setIsChatbotOpen(false)}
+        onClose={() => {
+          setIsChatbotOpen(false);
+          setIsChatbotMinimized(false);
+        }}
+        isMinimized={isChatbotMinimized}
+        onMinimize={() => setIsChatbotMinimized(true)}
+        onMaximize={() => setIsChatbotMinimized(false)}
       />
       <ReportIssueModal
         isOpen={isReportModalOpen}

@@ -209,7 +209,7 @@ const getRecommendation = (answers: Record<number, string>) => {
 };
 
 const getRecommendationReason = (
-  answers: Record<number, string>,
+  _answers: Record<number, string>,
   genres: string[]
 ) => {
   const genreReasons: Record<string, string> = {

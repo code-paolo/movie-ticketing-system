@@ -2,12 +2,13 @@ import { useNavigate } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { getPopularFAQs } from "@/data/faq-data";
+import type { ReactElement } from "react";
 
 interface Step {
   number: number;
   title: string;
   description: string;
-  icon: JSX.Element;
+  icon: ReactElement;
   color: string;
 }
 

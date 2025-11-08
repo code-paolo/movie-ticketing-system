@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
-import { faqData, faqCategories, getFAQsByCategory } from "@/data/faq-data";
+import { faqCategories, getFAQsByCategory } from "@/data/faq-data";
 
 export function FAQPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");

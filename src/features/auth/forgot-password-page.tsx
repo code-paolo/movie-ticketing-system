@@ -65,7 +65,7 @@ export function ForgotPasswordPage() {
     }
   };
 
-  const handleResetSubmit = async (data: ResetPasswordFormData) => {
+  const handleResetSubmit = async (_data: ResetPasswordFormData) => {
     try {
       // TODO: Replace with actual API call
       await new Promise((resolve) => setTimeout(resolve, 1000));
